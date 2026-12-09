@@ -1,0 +1,24 @@
+∗ What does a value in this column represent? What values might you see here?
+In the Categories table the category name has the value of types of food categories. like beverages and seafood.
+
+∗ Is this column a part of the primary key to this table?
+No it is not
+
+∗ Is this column a part of a foreign key that points to a record in another table?
+No it is not
+
+∗ Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+It can be if there are no other common columns to connect it to a table. However It would be
+better to use the primary key for this table.
+
+∗ Do you believe this column is appropriately named for Data Analysis purposes?
+Yeah I would say so. The only thing I would change if in Power BI is including a space inbetween Category and Name.
+
+∗ If not, what might be a more appropriate name?
+Category Name
+
+∗ What might be the data type and format for this column in a Power BI Model?
+ABC
+
+∗ Can you think of any calculations where this column data might be used?
+Yes, It could be used as a filter in a slicer. Or just to see how much revenue the category has made.
